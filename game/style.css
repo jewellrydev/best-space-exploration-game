@@ -1,0 +1,29 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060f;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+#stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(1200px 700px at 50% 40%, #0a1030 0%, #04060f 70%);
+}
+#game {
+  width: min(100vw, 177.78vh);
+  height: min(100vh, 56.25vw);
+  display: block;
+  background: #04060f;
+  box-shadow: 0 0 80px rgba(64, 120, 255, 0.18);
+}
+#fallback {
+  display: none;
+  position: absolute;
+  color: #cfe3ff;
+  font-size: 14px;
+}
